@@ -1,13 +1,13 @@
 {
-  "version_code": 36,
-  "version_name": "2.10.1",
-  "apk_url": "https://github.com/JiangMak-Yiu/jiangtv/releases/download/v2.10.1/jiangtv-v2.10.1.apk",
-  "size": 6265829,
-  "sha256": "9f13ebd3f7131b5625855ca2508e1cbf710a2e94b33be9dc33554802e41542f1",
+  "version_code": 37,
+  "version_name": "2.11.0",
+  "apk_url": "https://github.com/JiangMak-Yiu/jiangtv/releases/download/v2.11.0/jiangtv-v2.11.0.apk",
+  "size": 6267413,
+  "sha256": "54a1944b5db2a250ff51e4ad44ebcc3006d8edc81ad9587a0e75439250984c26",
   "published_at": "2026-12-29",
   "changelog": [
-    "导航页顶部改为 动漫 / 影视 / 网盘 三个分类",
-    "网盘分类合并全部网盘条目（93 个）",
-    "保留导航卡片延迟探针"
+    "工具页新增「直播源制作」：勾选接口库直播源或粘贴地址，按关键词包含/排除合并，生成自己的 M3U/TXT 接口",
+    "生成的直播源接口支持复制、推送到电视",
+    "接口库直播源新增「江江精选直播源（央视·卫视·港澳台）」精选源"
   ]
 }
