@@ -1,12 +1,12 @@
 {
-  "version_code": 61,
-  "version_name": "2.20.0",
-  "apk_url": "https://github.com/JiangMak-Yiu/jiangtv/releases/download/v2.20.0/jiangtv-v2.20.0.apk",
-  "size": 6324197,
-  "sha256": "a9e9240ade25a1cf1f73fe28991ed32cee6c90d76d54e33b98f6ca19e1a31118",
+  "version_code": 62,
+  "version_name": "2.21.0",
+  "apk_url": "https://github.com/JiangMak-Yiu/jiangtv/releases/download/v2.21.0/jiangtv-v2.21.0.apk",
+  "size": 6324289,
+  "sha256": "4f0410ade071356554990219d9fbbbdf2e35f3cf7bbb234ebb864e9a38421092",
   "published_at": "2026-12-29",
   "changelog": [
-    "接口详情页新增底部悬浮操作栏：复制接口地址、推送到电视、复制备份地址统一放到底栏",
-    "去掉顶部复制图标和页面中部/江江备份区的按钮，页面更清爽"
+    "软件详情页新增底部悬浮操作栏：下载/打开主按钮、复制链接、收藏统一放到底栏",
+    "去掉顶部复制和收藏图标、页面中部主操作按钮"
   ]
 }
