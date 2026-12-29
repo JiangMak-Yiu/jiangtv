@@ -1,13 +1,14 @@
 {
-  "version_code": 55,
-  "version_name": "2.18.0",
-  "apk_url": "https://github.com/JiangMak-Yiu/jiangtv/releases/download/v2.18.0/jiangtv-v2.18.0.apk",
-  "size": 6322893,
-  "sha256": "015deef1d418c9455547eed8a4522acf9f870404c82b89fd5bbe1d0f8e17d27f",
+  "version_code": 56,
+  "version_name": "2.18.1",
+  "apk_url": "https://github.com/JiangMak-Yiu/jiangtv/releases/download/v2.18.1/jiangtv-v2.18.1.apk",
+  "size": 6323621,
+  "sha256": "99ed62af79b8b28f75964d73743bcc8747e202e217965e6e0c0253ea05b32c91",
   "published_at": "2026-12-29",
   "changelog": [
-    "本地包制作改为生成 ZIP 后自动解压安装到内部存储 jiangtv 目录，生成 clan://localhost/jiangtv/<包名>/api.json",
-    "新增「本地包管理」工具：查看 jiangtv 里的本地包，复制本地接口 / 多仓索引，删除包和同名 ZIP",
-    "需授予所有文件访问权限；同名包覆盖更新，自动维护 jiangtv/index.json 多仓索引"
+    "接口解析支持带 // 注释、块注释和尾随逗号的 TVBox 配置（如雷蒙 lempg.json）",
+    "本地包制作支持接口里的 ./ 相对路径：按原接口地址解析 spider、站点 jar/js/py、ext 资源并一起下载",
+    "支持 ext 中 $$$ 复合参数里的相对/绝对资源路径，本地包资源上限提高到 240 个 / 90MB",
+    "跳过 127.0.0.1 / 局域网直播地址，避免打包时长时间卡在无意义下载"
   ]
 }
