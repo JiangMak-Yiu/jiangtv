@@ -1,11 +1,13 @@
 {
-  "version_code": 42,
-  "version_name": "2.15.1",
-  "apk_url": "https://github.com/JiangMak-Yiu/jiangtv/releases/download/v2.15.1/jiangtv-v2.15.1.apk",
-  "size": 6312117,
-  "sha256": "2dace2b28729f03d01d9618807393f95949628110648159639300a62ebf7258c",
+  "version_code": 43,
+  "version_name": "2.16.0",
+  "apk_url": "https://github.com/JiangMak-Yiu/jiangtv/releases/download/v2.16.0/jiangtv-v2.16.0.apk",
+  "size": 6315205,
+  "sha256": "db2e92b86919a54376d2acf51ff4892ccd0bfc6ad0af3573583ddd6c72f3d30e",
   "published_at": "2026-12-29",
   "changelog": [
-    "应用内下载页触发下载后自动关闭页面，返回软件详情页"
+    "首页右上角刷新按钮右边新增下载按钮，进入下载记录页",
+    "下载记录实时显示进行中的任务（状态/百分比/进度条），下面列出历史下载（已完成/失败）",
+    "已完成记录支持一键打开/安装，失败记录可删除；新增 REQUEST_INSTALL_PACKAGES 权限"
   ]
 }
