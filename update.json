@@ -1,11 +1,12 @@
 {
-  "version_code": 60,
-  "version_name": "2.19.1",
-  "apk_url": "https://github.com/JiangMak-Yiu/jiangtv/releases/download/v2.19.1/jiangtv-v2.19.1.apk",
-  "size": 6324161,
-  "sha256": "74a73c8ef904586d56e8e982d9b2b4b2000b044f661d743ba1e5f09886f2c32c",
+  "version_code": 61,
+  "version_name": "2.20.0",
+  "apk_url": "https://github.com/JiangMak-Yiu/jiangtv/releases/download/v2.20.0/jiangtv-v2.20.0.apk",
+  "size": 6324197,
+  "sha256": "a9e9240ade25a1cf1f73fe28991ed32cee6c90d76d54e33b98f6ca19e1a31118",
   "published_at": "2026-12-29",
   "changelog": [
-    "本地包制作输入框标题去掉「（本机直接拉取）」"
+    "接口详情页新增底部悬浮操作栏：复制接口地址、推送到电视、复制备份地址统一放到底栏",
+    "去掉顶部复制图标和页面中部/江江备份区的按钮，页面更清爽"
   ]
 }
