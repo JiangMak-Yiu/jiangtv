@@ -1,11 +1,11 @@
 {
-  "version_code": 50,
-  "version_name": "2.16.7",
-  "apk_url": "https://github.com/JiangMak-Yiu/jiangtv/releases/download/v2.16.7/jiangtv-v2.16.7.apk",
-  "size": 6315917,
-  "sha256": "9c9eb263fa290943645c0e2fc1023cc96c2db7cd5d44190937a260cc0a6e4d44",
+  "version_code": 51,
+  "version_name": "2.16.8",
+  "apk_url": "https://github.com/JiangMak-Yiu/jiangtv/releases/download/v2.16.8/jiangtv-v2.16.8.apk",
+  "size": 6316053,
+  "sha256": "cb83c1627499528b62e5499c2348dd590394c53d2f2a5d4a57d66290dfab72d5",
   "published_at": "2026-12-29",
   "changelog": [
-    "底部导航切换页面加方向过渡动画：向后切换从右滑入，向前切换从左滑入"
+    "筛选弹窗加关闭过渡动画：选择平台后弹窗下滑收起、遮罩淡出再关闭"
   ]
 }
