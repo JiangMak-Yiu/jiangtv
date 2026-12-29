@@ -1,12 +1,11 @@
 {
-  "version_code": 57,
-  "version_name": "2.18.2",
-  "apk_url": "https://github.com/JiangMak-Yiu/jiangtv/releases/download/v2.18.2/jiangtv-v2.18.2.apk",
-  "size": 6324373,
-  "sha256": "1eaee62611801fc0aa5cfa775d80bc4a2b8bb3f573dabbf677320859fbed6919",
+  "version_code": 58,
+  "version_name": "2.18.3",
+  "apk_url": "https://github.com/JiangMak-Yiu/jiangtv/releases/download/v2.18.3/jiangtv-v2.18.3.apk",
+  "size": 6324121,
+  "sha256": "bbc12ed53c126485c0ee64e531f4191cd3d40ba915f853ad56f285449872e680",
   "published_at": "2026-12-29",
   "changelog": [
-    "本地包制作新增进度条：预估资源总数，显示当前阶段、百分比、已处理/总数和当前文件",
-    "进度分段：准备 → 下载资源(2-88%) → 压缩(91%) → 写入解压(96%) → 完成(100%)"
+    "本地包制作页删除顶部说明卡片，界面更简洁"
   ]
 }
