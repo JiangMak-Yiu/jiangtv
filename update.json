@@ -1,11 +1,12 @@
 {
-  "version_code": 53,
-  "version_name": "2.16.10",
-  "apk_url": "https://github.com/JiangMak-Yiu/jiangtv/releases/download/v2.16.10/jiangtv-v2.16.10.apk",
-  "size": 6316765,
-  "sha256": "881a833a1e49011a7667b52b886193e44c806e44bd7311d59acbb9e1c9f7375c",
+  "version_code": 54,
+  "version_name": "2.17.0",
+  "apk_url": "https://github.com/JiangMak-Yiu/jiangtv/releases/download/v2.17.0/jiangtv-v2.17.0.apk",
+  "size": 6317613,
+  "sha256": "45dcfe3e9c6e7d53df8f7ff6a9a5eb520e7ceab34365b24b9ef1a9bc88df9ea3",
   "published_at": "2026-12-29",
   "changelog": [
-    "修复进入页面/切换 Tab 时页面抖动：整页位移动画改为纯淡入，不再对主滚动容器做 transform"
+    "工具页新增独立「本地包制作」工具：拉取/粘贴/载入接口制作草稿后直接打包本地包 ZIP",
+    "接口制作、接口解析里的「制作本地包 ZIP」按钮移出，页面更简洁"
   ]
 }
