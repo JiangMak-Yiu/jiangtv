@@ -1,13 +1,12 @@
 {
-  "version_code": 63,
-  "version_name": "2.22.0",
-  "apk_url": "https://github.com/JiangMak-Yiu/jiangtv/releases/download/v2.22.0/jiangtv-v2.22.0.apk",
-  "size": 6324265,
-  "sha256": "73b98b7149870f685d68a6f83511f29e5159029044d36a6b6dfaa343a1b04811",
+  "version_code": 64,
+  "version_name": "2.23.0",
+  "apk_url": "https://github.com/JiangMak-Yiu/jiangtv/releases/download/v2.23.0/jiangtv-v2.23.0.apk",
+  "size": 6324101,
+  "sha256": "6d03ab6f2027b96829adf048c14a129945bb76c2eec3ab887954b467f5dd5c06",
   "published_at": "2026-12-29",
   "changelog": [
-    "软件详情页删除「下载与链接」列表（底部悬浮栏已有下载）",
-    "底部悬浮栏支持多条下载线路：主线路在中间，其余线路以附加按钮排列在下方",
-    "收藏提示文字改为点详情底部星标"
+    "软件列表去掉收藏星标和顶部「收藏」分类，收藏只在「我的 → 我的收藏」查看",
+    "长按快捷菜单去掉收藏项，收藏统一在软件详情底部星标操作"
   ]
 }
