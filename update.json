@@ -1,11 +1,11 @@
 {
-  "version_code": 44,
-  "version_name": "2.16.1",
-  "apk_url": "https://github.com/JiangMak-Yiu/jiangtv/releases/download/v2.16.1/jiangtv-v2.16.1.apk",
-  "size": 6315249,
-  "sha256": "d96b9020dc0f097a86d1c81c3e77ef4613a19268d9245b9ce15c819aebe9f032",
+  "version_code": 45,
+  "version_name": "2.16.2",
+  "apk_url": "https://github.com/JiangMak-Yiu/jiangtv/releases/download/v2.16.2/jiangtv-v2.16.2.apk",
+  "size": 6315357,
+  "sha256": "8f231be563cef10896ee95dd40ac745f91075780127fcd171c4a56fb787ffc42",
   "published_at": "2026-12-29",
   "changelog": [
-    "下载记录从底部弹层改为独立页面：点首页下载按钮进入，下面按「正在下载 / 历史记录」分组"
+    "美化下载记录页「打开」按钮：主题色胶囊按钮 + 包图标 + 光泽阴影，按压缩放"
   ]
 }
