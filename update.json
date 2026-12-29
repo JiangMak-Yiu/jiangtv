@@ -1,14 +1,11 @@
 {
-  "version_code": 41,
-  "version_name": "2.15.0",
-  "apk_url": "https://github.com/JiangMak-Yiu/jiangtv/releases/download/v2.15.0/jiangtv-v2.15.0.apk",
-  "size": 6312101,
-  "sha256": "82e2606e3319b0a7f56e3f3b308cf54d1ad734118018037f9b4e9884deb95dc4",
+  "version_code": 42,
+  "version_name": "2.15.1",
+  "apk_url": "https://github.com/JiangMak-Yiu/jiangtv/releases/download/v2.15.1/jiangtv-v2.15.1.apk",
+  "size": 6312117,
+  "sha256": "2dace2b28729f03d01d9618807393f95949628110648159639300a62ebf7258c",
   "published_at": "2026-12-29",
   "changelog": [
-    "新增应用内页面浏览：点网盘下载/导航站卡片/官网不再跳系统浏览器，改在 App 内 WebView 打开",
-    "页面内工具栏：返回、标题、刷新、系统浏览器打开、关闭；支持页面后退",
-    "网页触发的下载直接交给系统 DownloadManager（带 Cookie/Referer），下载 APK 通知栏可点开安装",
-    "修正网盘下载被误判为直链下载的问题：只有真正的直链才直接下载，yp 页面在应用内打开后点下载"
+    "应用内下载页触发下载后自动关闭页面，返回软件详情页"
   ]
 }
