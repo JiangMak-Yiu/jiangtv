@@ -1,12 +1,15 @@
 {
-  "version_code": 64,
-  "version_name": "2.23.0",
-  "apk_url": "https://github.com/JiangMak-Yiu/jiangtv/releases/download/v2.23.0/jiangtv-v2.23.0.apk",
-  "size": 6324101,
-  "sha256": "6d03ab6f2027b96829adf048c14a129945bb76c2eec3ab887954b467f5dd5c06",
+  "version_code": 65,
+  "version_name": "2.24.0",
+  "apk_url": "https://github.com/JiangMak-Yiu/jiangtv/releases/download/v2.24.0/jiangtv-v2.24.0.apk",
+  "size": 6330513,
+  "sha256": "5e8b911070a252cb01b1e8f2d39fb76e7abdf2c3090daecb6edb91e42e1b190f",
   "published_at": "2026-12-29",
   "changelog": [
-    "软件列表去掉收藏星标和顶部「收藏」分类，收藏只在「我的 → 我的收藏」查看",
-    "长按快捷菜单去掉收藏项，收藏统一在软件详情底部星标操作"
+    "直播源转换、接口制作、接口解析、直播源检测改为本机直连拉取，不再走站点代取",
+    "下载记录支持失败重试、清空已完成记录（下载文件仍保留），并读取原始下载地址",
+    "App 内更新：原生下载 APK，支持进度、暂停/继续、取消，SHA-256 校验，下载源失败自动切换镜像，完成后直接拉起系统安装",
+    "本地包制作支持资源缓存与条件请求复用，失败资源可一键重试，只重新拉取失败项",
+    "软件库与接口库记住上次分类/平台/搜索词，搜索框支持最近搜索历史与清空"
   ]
 }
