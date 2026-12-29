@@ -1,11 +1,15 @@
 {
-  "version_code": 51,
-  "version_name": "2.16.8",
-  "apk_url": "https://github.com/JiangMak-Yiu/jiangtv/releases/download/v2.16.8/jiangtv-v2.16.8.apk",
-  "size": 6316053,
-  "sha256": "cb83c1627499528b62e5499c2348dd590394c53d2f2a5d4a57d66290dfab72d5",
+  "version_code": 52,
+  "version_name": "2.16.9",
+  "apk_url": "https://github.com/JiangMak-Yiu/jiangtv/releases/download/v2.16.9/jiangtv-v2.16.9.apk",
+  "size": 6316789,
+  "sha256": "cbb5b517ef2308821464a1bb939ae3ceb9220387ba9625245f8e885699275ed4",
   "published_at": "2026-12-29",
   "changelog": [
-    "筛选弹窗加关闭过渡动画：选择平台后弹窗下滑收起、遮罩淡出再关闭"
+    "软件详情页/接口详情页/工具页/主题设置/更新设置补关闭过渡动画",
+    "长按菜单、局域网推送弹层补关闭下滑动画",
+    "收藏星标点按弹跳动画",
+    "复制成功在按钮上方显示「✓ 已复制」短浮标",
+    "Toast 提示补退出淡出动画"
   ]
 }
