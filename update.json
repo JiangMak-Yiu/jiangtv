@@ -1,13 +1,13 @@
 {
-  "version_code": 37,
-  "version_name": "2.11.0",
-  "apk_url": "https://github.com/JiangMak-Yiu/jiangtv/releases/download/v2.11.0/jiangtv-v2.11.0.apk",
-  "size": 6267413,
-  "sha256": "54a1944b5db2a250ff51e4ad44ebcc3006d8edc81ad9587a0e75439250984c26",
+  "version_code": 38,
+  "version_name": "2.12.0",
+  "apk_url": "https://github.com/JiangMak-Yiu/jiangtv/releases/download/v2.12.0/jiangtv-v2.12.0.apk",
+  "size": 6268105,
+  "sha256": "09af225512fb213d9820e5a114df96be7e6b4f1bf4cdd930cf1d8b2233943b50",
   "published_at": "2026-12-29",
   "changelog": [
-    "工具页新增「直播源制作」：勾选接口库直播源或粘贴地址，按关键词包含/排除合并，生成自己的 M3U/TXT 接口",
-    "生成的直播源接口支持复制、推送到电视",
-    "接口库直播源新增「江江精选直播源（央视·卫视·港澳台）」精选源"
+    "接口制作新增「制作本地包 ZIP」：把 spider.jar 及站点引用的 js/py/json、直播列表下载打包到 TVBox/ 本地目录",
+    "本地包内置 4 种路径配置（api / api-clan / api-file / api-fileabs）和 README.txt 使用说明",
+    "生成后可直接下载 ZIP，复制地址"
   ]
 }
