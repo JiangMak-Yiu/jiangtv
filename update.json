@@ -1,15 +1,14 @@
 {
-  "version_code": 65,
-  "version_name": "2.24.0",
-  "apk_url": "https://github.com/JiangMak-Yiu/jiangtv/releases/download/v2.24.0/jiangtv-v2.24.0.apk",
-  "size": 6330513,
-  "sha256": "5e8b911070a252cb01b1e8f2d39fb76e7abdf2c3090daecb6edb91e42e1b190f",
+  "version_code": 66,
+  "version_name": "2.25.0",
+  "apk_url": "https://github.com/JiangMak-Yiu/jiangtv/releases/download/v2.25.0/jiangtv-v2.25.0.apk",
+  "size": 6333741,
+  "sha256": "c9aae859c9f70f1183b19ca0337a54fb5c4e1ffdd0e05d6b67b7a4e3ace714ed",
   "published_at": "2026-12-29",
   "changelog": [
-    "直播源转换、接口制作、接口解析、直播源检测改为本机直连拉取，不再走站点代取",
-    "下载记录支持失败重试、清空已完成记录（下载文件仍保留），并读取原始下载地址",
-    "App 内更新：原生下载 APK，支持进度、暂停/继续、取消，SHA-256 校验，下载源失败自动切换镜像，完成后直接拉起系统安装",
-    "本地包制作支持资源缓存与条件请求复用，失败资源可一键重试，只重新拉取失败项",
-    "软件库与接口库记住上次分类/平台/搜索词，搜索框支持最近搜索历史与清空"
+    "App 启动与回到前台时静默检查更新（12 小时节流），底部「我的」显示新版本红点，更新设置显示发现新版本",
+    "直播源检测改为 App 本机并发探测（原生 NetworkProbePlugin），失败时自动回退站点 probe_live.php",
+    "我的 → 数据与缓存新增「清理下载缓存」，显示本地包资源缓存 + 更新安装包占用并可一键清理",
+    "接口详情新增「本机测速」按钮，按当前手机网络实测接口可访问性与延迟"
   ]
 }
