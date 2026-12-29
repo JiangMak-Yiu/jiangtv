@@ -1,11 +1,11 @@
 {
-  "version_code": 47,
-  "version_name": "2.16.4",
-  "apk_url": "https://github.com/JiangMak-Yiu/jiangtv/releases/download/v2.16.4/jiangtv-v2.16.4.apk",
-  "size": 6315433,
-  "sha256": "9ee51b3fdc742dae3fa211c62c1062fd52015284dc47b1ff9fce790b50d106a7",
+  "version_code": 48,
+  "version_name": "2.16.5",
+  "apk_url": "https://github.com/JiangMak-Yiu/jiangtv/releases/download/v2.16.5/jiangtv-v2.16.5.apk",
+  "size": 6315529,
+  "sha256": "362ecc84540af0d58165a077b87173938d9bab989dfb3aa6000d468f3d151c2e",
   "published_at": "2026-12-29",
   "changelog": [
-    "回顶按钮加动画：箭头上下轻浮动 + 主题色呼吸光环 + 出现时回弹"
+    "回顶按钮显示和消失都加了过渡动画：显示弹性上浮，消失缩回淡出，常驻 DOM 用 .show 切换"
   ]
 }
