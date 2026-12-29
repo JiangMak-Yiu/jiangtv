@@ -1,13 +1,13 @@
 {
-  "version_code": 39,
-  "version_name": "2.13.0",
-  "apk_url": "https://github.com/JiangMak-Yiu/jiangtv/releases/download/v2.13.0/jiangtv-v2.13.0.apk",
+  "version_code": 40,
+  "version_name": "2.14.0",
+  "apk_url": "https://github.com/JiangMak-Yiu/jiangtv/releases/download/v2.14.0/jiangtv-v2.14.0.apk",
+  "size": 6307337,
+  "sha256": "7ead46bcbefcb1b787f7040f3afeaacf1ea4fe1c541cc3684e8ed0a02eae8a13",
   "published_at": "2026-12-29",
   "changelog": [
-    "接口解析支持「制作本地包 ZIP」：解析 Base64/AES/明文接口后直接生成本地包下载",
-    "本地包保留解析出的全部字段（wallpaper/rules/doh/flags 等），并改写 rules 里的 jar/js/json 资源",
-    "本地包内仍含 4 种路径配置与 README.txt"
-  ],
-  "size": 6268381,
-  "sha256": "0c2f0ef3b6796a14640eb46a028152a65bbaeb83ecdb4dc189f68a960307c157"
+    "接口制作/接口解析「制作本地包 ZIP」改为手机本地导出：本机下载资源、本机改路径并打 ZIP，直接保存到系统下载目录",
+    "不再上传配置、不再经过服务器打包/生成链接；新增原生 LocalPkg 插件（原生下载 + 保存 ZIP）",
+    "保留本地 4 套路径配置、README.txt、spider md5 与跳过清单提示"
+  ]
 }
