@@ -1,11 +1,12 @@
 {
-  "version_code": 58,
-  "version_name": "2.18.3",
-  "apk_url": "https://github.com/JiangMak-Yiu/jiangtv/releases/download/v2.18.3/jiangtv-v2.18.3.apk",
-  "size": 6324121,
-  "sha256": "bbc12ed53c126485c0ee64e531f4191cd3d40ba915f853ad56f285449872e680",
+  "version_code": 59,
+  "version_name": "2.19.0",
+  "apk_url": "https://github.com/JiangMak-Yiu/jiangtv/releases/download/v2.19.0/jiangtv-v2.19.0.apk",
+  "size": 6324173,
+  "sha256": "a77ec110d5ca26acc60f138f0281b8352051925ef578d4cfa4ba0d8b4e694baa",
   "published_at": "2026-12-29",
   "changelog": [
-    "本地包制作页删除顶部说明卡片，界面更简洁"
+    "本地包制作的接口地址改为本机直接拉取，不再走服务器 fetch_url.php 代取",
+    "输入框标题改为「接口地址（本机直接拉取）」"
   ]
 }
