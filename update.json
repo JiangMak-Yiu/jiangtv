@@ -1,15 +1,14 @@
 {
-  "version_code": 67,
-  "version_name": "2.26.0",
-  "apk_url": "https://github.com/JiangMak-Yiu/jiangtv/releases/download/v2.26.0/jiangtv-v2.26.0.apk",
-  "size": 6337641,
-  "sha256": "b85e26a09d56e9565efb44abcd957dfff1cd46e723849292f7920bc52c6dae3b",
+  "version_code": 68,
+  "version_name": "2.27.0",
+  "apk_url": "https://github.com/JiangMak-Yiu/jiangtv/releases/download/v2.27.0/jiangtv-v2.27.0.apk",
+  "size": 6340909,
+  "sha256": "f47e5b14e72bc99c8d6e615f7c0ecb895ebd972e0be864cbc94855e33b9151bb",
   "published_at": "2026-12-29",
   "changelog": [
-    "本地包制作支持多仓配置：识别 urls / storeHouse / repos，先选仓库再制作，支持继续切换仓库",
-    "本地包制作新增资源预检：先显示资源数量、可访问/不可访问项和预计大小，确认后再开始制作",
-    "软件库与接口库支持下拉刷新",
-    "搜索框输入时按前缀匹配最近搜索",
-    "接口详情本机测速结果本地缓存，再次打开直接显示（成功缓存 7 天，失败缓存 30 分钟）"
+    "更新下载改为前台服务：通知栏显示进度，退出 App 或切到后台仍继续下载",
+    "支持 Range 断点续传，暂停/继续或网络失败重试后从已下载部分继续",
+    "新增「仅 Wi-Fi 下载更新」开关，移动网络下自动停止并提示，连接 Wi-Fi 后可续传",
+    "下载完成/失败显示通知，服务被系统回收后自动恢复未完成任务"
   ]
 }
