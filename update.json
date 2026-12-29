@@ -1,13 +1,14 @@
 {
-  "version_code": 40,
-  "version_name": "2.14.0",
-  "apk_url": "https://github.com/JiangMak-Yiu/jiangtv/releases/download/v2.14.0/jiangtv-v2.14.0.apk",
-  "size": 6307337,
-  "sha256": "7ead46bcbefcb1b787f7040f3afeaacf1ea4fe1c541cc3684e8ed0a02eae8a13",
+  "version_code": 41,
+  "version_name": "2.15.0",
+  "apk_url": "https://github.com/JiangMak-Yiu/jiangtv/releases/download/v2.15.0/jiangtv-v2.15.0.apk",
+  "size": 6312101,
+  "sha256": "82e2606e3319b0a7f56e3f3b308cf54d1ad734118018037f9b4e9884deb95dc4",
   "published_at": "2026-12-29",
   "changelog": [
-    "接口制作/接口解析「制作本地包 ZIP」改为手机本地导出：本机下载资源、本机改路径并打 ZIP，直接保存到系统下载目录",
-    "不再上传配置、不再经过服务器打包/生成链接；新增原生 LocalPkg 插件（原生下载 + 保存 ZIP）",
-    "保留本地 4 套路径配置、README.txt、spider md5 与跳过清单提示"
+    "新增应用内页面浏览：点网盘下载/导航站卡片/官网不再跳系统浏览器，改在 App 内 WebView 打开",
+    "页面内工具栏：返回、标题、刷新、系统浏览器打开、关闭；支持页面后退",
+    "网页触发的下载直接交给系统 DownloadManager（带 Cookie/Referer），下载 APK 通知栏可点开安装",
+    "修正网盘下载被误判为直链下载的问题：只有真正的直链才直接下载，yp 页面在应用内打开后点下载"
   ]
 }
