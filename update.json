@@ -1,14 +1,15 @@
 {
-  "version_code": 66,
-  "version_name": "2.25.0",
-  "apk_url": "https://github.com/JiangMak-Yiu/jiangtv/releases/download/v2.25.0/jiangtv-v2.25.0.apk",
-  "size": 6333741,
-  "sha256": "c9aae859c9f70f1183b19ca0337a54fb5c4e1ffdd0e05d6b67b7a4e3ace714ed",
+  "version_code": 67,
+  "version_name": "2.26.0",
+  "apk_url": "https://github.com/JiangMak-Yiu/jiangtv/releases/download/v2.26.0/jiangtv-v2.26.0.apk",
+  "size": 6337641,
+  "sha256": "b85e26a09d56e9565efb44abcd957dfff1cd46e723849292f7920bc52c6dae3b",
   "published_at": "2026-12-29",
   "changelog": [
-    "App 启动与回到前台时静默检查更新（12 小时节流），底部「我的」显示新版本红点，更新设置显示发现新版本",
-    "直播源检测改为 App 本机并发探测（原生 NetworkProbePlugin），失败时自动回退站点 probe_live.php",
-    "我的 → 数据与缓存新增「清理下载缓存」，显示本地包资源缓存 + 更新安装包占用并可一键清理",
-    "接口详情新增「本机测速」按钮，按当前手机网络实测接口可访问性与延迟"
+    "本地包制作支持多仓配置：识别 urls / storeHouse / repos，先选仓库再制作，支持继续切换仓库",
+    "本地包制作新增资源预检：先显示资源数量、可访问/不可访问项和预计大小，确认后再开始制作",
+    "软件库与接口库支持下拉刷新",
+    "搜索框输入时按前缀匹配最近搜索",
+    "接口详情本机测速结果本地缓存，再次打开直接显示（成功缓存 7 天，失败缓存 30 分钟）"
   ]
 }
