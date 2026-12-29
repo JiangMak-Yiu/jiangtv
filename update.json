@@ -1,12 +1,13 @@
 {
-  "version_code": 54,
-  "version_name": "2.17.0",
-  "apk_url": "https://github.com/JiangMak-Yiu/jiangtv/releases/download/v2.17.0/jiangtv-v2.17.0.apk",
-  "size": 6317613,
-  "sha256": "45dcfe3e9c6e7d53df8f7ff6a9a5eb520e7ceab34365b24b9ef1a9bc88df9ea3",
+  "version_code": 55,
+  "version_name": "2.18.0",
+  "apk_url": "https://github.com/JiangMak-Yiu/jiangtv/releases/download/v2.18.0/jiangtv-v2.18.0.apk",
+  "size": 6322893,
+  "sha256": "015deef1d418c9455547eed8a4522acf9f870404c82b89fd5bbe1d0f8e17d27f",
   "published_at": "2026-12-29",
   "changelog": [
-    "工具页新增独立「本地包制作」工具：拉取/粘贴/载入接口制作草稿后直接打包本地包 ZIP",
-    "接口制作、接口解析里的「制作本地包 ZIP」按钮移出，页面更简洁"
+    "本地包制作改为生成 ZIP 后自动解压安装到内部存储 jiangtv 目录，生成 clan://localhost/jiangtv/<包名>/api.json",
+    "新增「本地包管理」工具：查看 jiangtv 里的本地包，复制本地接口 / 多仓索引，删除包和同名 ZIP",
+    "需授予所有文件访问权限；同名包覆盖更新，自动维护 jiangtv/index.json 多仓索引"
   ]
 }
