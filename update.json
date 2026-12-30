@@ -1,12 +1,17 @@
 {
-  "version_code": 71,
-  "version_name": "2.29.1",
-  "apk_url": "https://github.com/JiangMak-Yiu/jiangtv/releases/download/v2.29.1/jiangtv-v2.29.1.apk",
-  "size": 6359361,
-  "sha256": "a0e9090c77a0b6f4a681eff843bed91efa0ffec210beb1e4591b6a7b4dbea288",
-  "published_at": "2026-12-30",
+  "version_code": 72,
+  "version_name": "2.30.0",
+  "apk_url": "https://github.com/JiangMak-Yiu/jiangtv/releases/download/v2.30.0/jiangtv-v2.30.0.apk",
+  "size": 6366949,
+  "sha256": "a6585aab552b824cd46e14258dd07dbc34640971817158d55ef5f1b52b1ca79b",
+  "published_at": "2026-12-31",
   "changelog": [
-    "高级下载设置改为底部弹窗，点开「打开设置」查看与修改",
-    "保存后自动关闭，恢复默认不影响弹窗"
+    "配置备份：新建/恢复/改名/删除/导出复制 JSON",
+    "接口归集：解密归集 + 本地化归集，支持批量、取消、编辑解密内容、编辑本地 api.json 并重建 ZIP、切回原始接口",
+    "流程中心：扫描本地接口、扫描本地爬虫文件、接口改装片段收藏与合成",
+    "我的接口增强：批量选择/启用/停用/删除、复制多仓 JSON、编辑备注与地址、远程地址导入、本地文件导入",
+    "任务日志实时刷新 + 导出 ZIP",
+    "本地包生成 本地仓.txt",
+    "高级设置补充下载重试次数、递归深度、User-Agent"
   ]
 }
