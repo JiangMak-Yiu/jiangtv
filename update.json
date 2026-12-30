@@ -1,14 +1,13 @@
 {
-  "version_code": 68,
-  "version_name": "2.27.0",
-  "apk_url": "https://github.com/JiangMak-Yiu/jiangtv/releases/download/v2.27.0/jiangtv-v2.27.0.apk",
-  "size": 6340909,
-  "sha256": "f47e5b14e72bc99c8d6e615f7c0ecb895ebd972e0be864cbc94855e33b9151bb",
-  "published_at": "2026-12-29",
+  "version_code": 69,
+  "version_name": "2.28.0",
+  "apk_url": "https://github.com/JiangMak-Yiu/jiangtv/releases/download/v2.28.0/jiangtv-v2.28.0.apk",
+  "size": 6350229,
+  "sha256": "e8e032b935be67ed0631a4d97f6af4258f0469876f6fcf67726725e1113f726b",
+  "published_at": "2026-12-30",
   "changelog": [
-    "更新下载改为前台服务：通知栏显示进度，退出 App 或切到后台仍继续下载",
-    "支持 Range 断点续传，暂停/继续或网络失败重试后从已下载部分继续",
-    "新增「仅 Wi-Fi 下载更新」开关，移动网络下自动停止并提示，连接 Wi-Fi 后可续传",
-    "下载完成/失败显示通知，服务被系统回收后自动恢复未完成任务"
+    "本地包体检：按清单核对文件缺失/大小不符，可一键补下并重建 ZIP",
+    "批量本地化：多地址/多仓库按顺序逐个生成，支持取消当前与剩余任务",
+    "下载增强：大文件分块多线程、断点续传、增量缓存、失败主机跳过与 GitHub 代理熔断"
   ]
 }
