@@ -1,16 +1,12 @@
 {
-  "version_code": 70,
-  "version_name": "2.29.0",
-  "apk_url": "https://github.com/JiangMak-Yiu/jiangtv/releases/download/v2.29.0/jiangtv-v2.29.0.apk",
-  "size": 6359181,
-  "sha256": "49241ba4c0257b0f07d89b2bcd85b207aa4de8be50954372fafd81ee222509cb",
+  "version_code": 71,
+  "version_name": "2.29.1",
+  "apk_url": "https://github.com/JiangMak-Yiu/jiangtv/releases/download/v2.29.1/jiangtv-v2.29.1.apk",
+  "size": 6359361,
+  "sha256": "a0e9090c77a0b6f4a681eff843bed91efa0ffec210beb1e4591b6a7b4dbea288",
   "published_at": "2026-12-30",
   "changelog": [
-    "本地包管理：全部体检、按原始接口更新单个/全部、取消更新",
-    "本地包导出 ZIP 到下载、系统分享",
-    "我的接口：备注/启停/排序/批量导入",
-    "任务日志：记录下载与修复过程，可导出",
-    "接口解析支持 PNG 文本块/IEND 尾部/二进制隐藏接口提取",
-    "高级下载设置：大小/数量上限、分块线程与阈值、超时、增量缓存"
+    "高级下载设置改为底部弹窗，点开「打开设置」查看与修改",
+    "保存后自动关闭，恢复默认不影响弹窗"
   ]
 }
