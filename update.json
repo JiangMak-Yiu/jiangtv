@@ -1,13 +1,16 @@
 {
-  "version_code": 69,
-  "version_name": "2.28.0",
-  "apk_url": "https://github.com/JiangMak-Yiu/jiangtv/releases/download/v2.28.0/jiangtv-v2.28.0.apk",
-  "size": 6350229,
-  "sha256": "e8e032b935be67ed0631a4d97f6af4258f0469876f6fcf67726725e1113f726b",
+  "version_code": 70,
+  "version_name": "2.29.0",
+  "apk_url": "https://github.com/JiangMak-Yiu/jiangtv/releases/download/v2.29.0/jiangtv-v2.29.0.apk",
+  "size": 6359181,
+  "sha256": "49241ba4c0257b0f07d89b2bcd85b207aa4de8be50954372fafd81ee222509cb",
   "published_at": "2026-12-30",
   "changelog": [
-    "本地包体检：按清单核对文件缺失/大小不符，可一键补下并重建 ZIP",
-    "批量本地化：多地址/多仓库按顺序逐个生成，支持取消当前与剩余任务",
-    "下载增强：大文件分块多线程、断点续传、增量缓存、失败主机跳过与 GitHub 代理熔断"
+    "本地包管理：全部体检、按原始接口更新单个/全部、取消更新",
+    "本地包导出 ZIP 到下载、系统分享",
+    "我的接口：备注/启停/排序/批量导入",
+    "任务日志：记录下载与修复过程，可导出",
+    "接口解析支持 PNG 文本块/IEND 尾部/二进制隐藏接口提取",
+    "高级下载设置：大小/数量上限、分块线程与阈值、超时、增量缓存"
   ]
 }
