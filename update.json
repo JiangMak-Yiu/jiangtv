@@ -1,13 +1,11 @@
 {
-  "version_code": 79,
-  "version_name": "2.37.0",
-  "size": 6485995,
-  "sha256": "9c85967f24b4aa49625f1a853910777aa9edd7bd1c3c54c71cf5dbdef6c730ee",
+  "version_code": 80,
+  "version_name": "2.37.1",
+  "size": 6486259,
+  "sha256": "06d171080c099f40ea15df19d25a55a9318058ae9befe93530412a3233bac8ea",
   "published_at": "2027-01-02",
   "changelog": [
-    "检查更新：每个加速源/直连源 8 秒超时，选到不通的源会快速失败并自动回退，不再卡几十秒",
-    "加速源预设：移除已失效的 ghfast.top，换成可用源 gh-proxy.org；之前选过 ghfast.top 会自动迁移",
-    "抓包防护：新增「允许系统代理」开关（更新设置和提示弹窗里都能开），用 Clash 等 HTTP 代理时不再拦更新/安装"
+    "修复：安装更新后仍反复提示「更新包已下载好」——启动时检查残留的更新包，若其版本号不大于当前版本（已安装或文件损坏）就自动清掉状态和通知"
   ],
-  "apk_url": "https://github.com/JiangMak-Yiu/jiangtv/releases/download/v2.37.0/jiangtv-v2.37.0.apk"
+  "apk_url": "https://github.com/JiangMak-Yiu/jiangtv/releases/download/v2.37.1/jiangtv-v2.37.1.apk"
 }
