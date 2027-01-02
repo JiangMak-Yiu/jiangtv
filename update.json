@@ -1,17 +1,14 @@
 {
-  "version_code": 73,
-  "version_name": "2.31.0",
-  "size": 6436701,
-  "sha256": "d42f9f0966114bfa5df361c2463f7585f64f848e38f587eca4e5b6e122992288",
+  "version_code": 74,
+  "version_name": "2.32.0",
+  "size": 6437685,
+  "sha256": "7ff8c36df5fe2fdbeb7a6c4954bb820c5e3e26bc4a7f29025608c2633c4e9a4a",
   "published_at": "2027-01-02",
   "changelog": [
-    "接口体检：批量检测接口延迟、点播/直播/解析数量与爬虫资源可达性",
-    "接口对比：比较两份接口配置，列出新增、删除、修改的站点",
-    "配置备份增强：支持导出/导入备份文件，每日自动备份并保留最近 5 份",
-    "直播源测试增强：深度检测清晰度/码率/分段，支持 EPG 匹配与智能分组",
-    "本地包管理新增历史版本与一键回滚（最多保留 5 份）",
-    "新增批量清洗替换：域名替换、关键词删除、自动去重",
-    "新增二维码分享/扫码导入：接口二维码、识别图片导入接口或配置备份"
+    "下载队列：最多并行 2 个任务，其余任务自动排队并在前台继续推进",
+    "暂停/继续：支持单个任务与全部暂停/继续（受系统 DownloadManager 限制，继续时会重新下载）",
+    "失败任务批量重试，并支持一键清空失败任务",
+    "已暂停任务支持全部继续、单个删除"
   ],
-  "apk_url": "https://github.com/JiangMak-Yiu/jiangtv/releases/download/v2.31.0/jiangtv-v2.31.0.apk"
+  "apk_url": "https://github.com/JiangMak-Yiu/jiangtv/releases/download/v2.32.0/jiangtv-v2.32.0.apk"
 }
