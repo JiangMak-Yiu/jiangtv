@@ -1,14 +1,13 @@
 {
-  "version_code": 78,
-  "version_name": "2.36.0",
-  "size": 6485739,
-  "sha256": "7aefb6c7842f8ed85f7f078cd1d2520ea554bac2bee8a33c96ecf038ad6830c4",
+  "version_code": 79,
+  "version_name": "2.37.0",
+  "size": 6485995,
+  "sha256": "9c85967f24b4aa49625f1a853910777aa9edd7bd1c3c54c71cf5dbdef6c730ee",
   "published_at": "2027-01-02",
   "changelog": [
-    "抓包防护加固：WebDAV 密码改用 Android Keystore 加密保存；启动时校验自身签名指纹，被重打包直接退出；更新/安装/云同步前重新检测环境；正式包关闭 WebView 远程调试",
-    "存储收尾：超大的接口快照只存 hash+摘要，自动清理已删除接口的快照；申请持久化存储并在切后台时落盘；体检历史只保存失败子仓；本机存储新增清理订阅快照",
-    "下载兜底：开机后自动恢复未完成的下载任务；普通下载支持可选 sha256 校验；更新包下载完成后 App 内弹出「立即安装」",
-    "直播与体检：深度检测首段下载改为 4 路并发；EPG 缓存 12 小时并支持按频道名兜底匹配；更新设置新增「更新日志」可看最近 5 个版本"
+    "检查更新：每个加速源/直连源 8 秒超时，选到不通的源会快速失败并自动回退，不再卡几十秒",
+    "加速源预设：移除已失效的 ghfast.top，换成可用源 gh-proxy.org；之前选过 ghfast.top 会自动迁移",
+    "抓包防护：新增「允许系统代理」开关（更新设置和提示弹窗里都能开），用 Clash 等 HTTP 代理时不再拦更新/安装"
   ],
-  "apk_url": "https://github.com/JiangMak-Yiu/jiangtv/releases/download/v2.36.0/jiangtv-v2.36.0.apk"
+  "apk_url": "https://github.com/JiangMak-Yiu/jiangtv/releases/download/v2.37.0/jiangtv-v2.37.0.apk"
 }
