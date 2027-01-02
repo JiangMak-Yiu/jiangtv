@@ -1,14 +1,13 @@
 {
-  "version_code": 74,
-  "version_name": "2.32.0",
-  "size": 6437685,
-  "sha256": "7ff8c36df5fe2fdbeb7a6c4954bb820c5e3e26bc4a7f29025608c2633c4e9a4a",
+  "version_code": 75,
+  "version_name": "2.33.0",
+  "size": 6445901,
+  "sha256": "af450d8f739894f69d13435f04e107b417bfbfec37556063c59562d14ed73a9f",
   "published_at": "2027-01-02",
   "changelog": [
-    "下载队列：最多并行 2 个任务，其余任务自动排队并在前台继续推进",
-    "暂停/继续：支持单个任务与全部暂停/继续（受系统 DownloadManager 限制，继续时会重新下载）",
-    "失败任务批量重试，并支持一键清空失败任务",
-    "已暂停任务支持全部继续、单个删除"
+    "下载真断点续传：改用自研下载服务，支持 Range 续传、暂停保留进度、继续不重下、前台通知与最多 2 并发",
+    "我的接口订阅更新：我的接口可检查新版本，查看差异后应用或忽略，支持每 6 小时自动检查",
+    "接口体检升级：多仓递归检查子仓并汇总失败原因，保留历史体检记录与上次结果对比，可复制可用接口的多仓 JSON"
   ],
-  "apk_url": "https://github.com/JiangMak-Yiu/jiangtv/releases/download/v2.32.0/jiangtv-v2.32.0.apk"
+  "apk_url": "https://github.com/JiangMak-Yiu/jiangtv/releases/download/v2.33.0/jiangtv-v2.33.0.apk"
 }
